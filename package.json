@@ -4,7 +4,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.26.0",
   "prettier": "@dume/dev-config/lint/prettier",
   "scripts": {
     "postinstall": "manypkg check",
