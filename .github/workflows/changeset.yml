@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup environment
-        uses: smndhm/dev-config/ci/setup@d2aae5ea75d99a4760487e8ea5f38fea788de737 # main
+        uses: smndhm/dev-config/ci/setup@b7fbc71c6d9f91b6837e18d335b09ccdbc1846b0 # main
 
       - name: Publish packages
         uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
