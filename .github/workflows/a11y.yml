@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup environment
-        uses: smndhm/dev-config/ci/setup@4fe32e828b08833019e777a23503784d669b70bc # main
+        uses: smndhm/dev-config/ci/setup@4fa2258b85bcb6de493ec1b493e77f7f204e1d61 # main
 
       - name: Install Chromium
         run: pnpm --filter simon.duhem.fr exec playwright install --with-deps chromium
