@@ -12,7 +12,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Setup environment
-        uses: smndhm/dev-config/ci/setup@4fa2258b85bcb6de493ec1b493e77f7f204e1d61 # main
+        uses: smndhm/dev-config/ci/setup@acb1f387753f430e9f8391ad6afb02593c707caa # main
 
       - name: Lint
         run: pnpm lint
