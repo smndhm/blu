@@ -42,9 +42,10 @@ Et puis un jour, Nico, un collègue, m’a partagé ça, repéré dans le code d
 <details>
 <summary>Transcription du message de Nico</summary>
 
+<!-- prettier-ignore -->
 ```html
 <header aria-hidden="false">
-  <img src="./blu/blu.png" alt="blu blu" />
+  <img src="./blu/blu.png" alt="blu blu">
 </header>
 ```
 
