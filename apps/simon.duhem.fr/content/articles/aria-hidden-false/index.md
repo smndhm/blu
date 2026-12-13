@@ -9,6 +9,7 @@ origin: { title: 24 jours de web, href: https://www.24joursdeweb.fr/2026/aria-hi
 # Sur le CV, section Conférences et articles
 onCv: true
 ogImage: og.png
+ogImageAlt: '24 jours de web, jour 12 : « aria-hidden="false", l’enquête », par Simon Duhem, sur l’illustration enneigée de l’édition 2026.'
 layout: 'layouts/post.njk'
 ---
 
