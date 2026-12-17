@@ -34,7 +34,7 @@ jobs:
 
       # Same Node version (.nvmrc) and install as the other workflows
       - name: Setup environment
-        uses: smndhm/dev-config/ci/setup@d82b3642c05bb671ef0dde0bb4988513e51c4ef0 # main
+        uses: smndhm/dev-config/ci/setup@032ab399c740d106469133b6799ba1c868cc384a # main
 
       # Also builds its workspace dependencies first (ia-postrophe script)
       - name: Build simon.duhem.fr
