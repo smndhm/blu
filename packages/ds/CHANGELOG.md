@@ -1,5 +1,25 @@
 # @dume/ds
 
+## 0.10.1
+
+### Patch Changes
+
+- d86c0f3: Updated dependency `@fontsource-variable/bricolage-grotesque` to `5.3.2`.
+- 9b91fdb: Updated dependency `vite-plus` to `1.5.1`.
+- a08c50e: Updated dependency `@playwright/test` to `1.66.0`.
+  Updated dependency `playwright` to `1.66.0`.
+- ac5bd42: Updated dependency `vite-plus` to `1.10.0`.
+- 46f6513: Updated dependency `vite-plus` to `1.6.0`.
+- cb92aa7: Updated dependency `@fontsource-variable/bricolage-grotesque` to `5.3.1`.
+  Updated dependency `@fontsource-variable/instrument-sans` to `5.3.1`.
+- c40b10e: Updated dependency `vite-plus` to `1.7.0`.
+- 0d0fa60: Updated dependency `vite-plus` to `1.9.0`.
+- 6bf3c7a: Updated dependency `playwright` to `1.65.1`.
+  Updated dependency `@playwright/test` to `1.65.1`.
+- da9565d: Updated dependency `vite-plus` to `1.8.0`.
+- bb35a9b: Updated dependency `@playwright/test` to `1.65.2`.
+  Updated dependency `playwright` to `1.65.2`.
+
 ## 0.10.0
 
 ### Minor Changes
