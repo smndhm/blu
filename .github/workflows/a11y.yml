@@ -50,7 +50,7 @@ jobs:
         run: mkdir -p slides-pdf && cp apps/slides/dist/*.pdf slides-pdf/ && node packages/pdf-ua/src/cli.js slides-pdf/*.pdf
 
       - name: Check the CV's and the slides' PDFs with veraPDF (PDF/UA-1)
-        uses: docker://verapdf/cli:v1.30.4@sha256:eec497dd0b54e03e2cb78fdb58d6e0c3da8b953774a1cb5e6e927d8651eac9e5
+        uses: docker://verapdf/cli:v1.30.4@sha256:c41b98f5d8617c5bc160862504899be4abbbc9956d9efd1cfe0148b86443c8e3
         with:
           args: --flavour ua1 --format text --verbose --loglevel 0 apps/simon.duhem.fr/_site/cv/simon-duhem-cv.pdf apps/simon.duhem.fr/_site/en/cv/simon-duhem-cv-en.pdf slides-pdf
 
