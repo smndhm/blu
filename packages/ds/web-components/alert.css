@@ -7,20 +7,20 @@
   /* All but the custom properties: the tokens stay; light or dark as the system, after it */
   all: initial;
   position: fixed;
+  inset: var(--ds-b-size-12) var(--ds-b-size-12) auto;
 
   /* The highest there is, the largest 32-bit integer: above the page's own sticky headers, players and dialogs */
   z-index: 2147483647;
   display: flex;
   justify-content: center;
-  color-scheme: light dark;
-  inset: var(--ds-b-size-12) var(--ds-b-size-12) auto;
   pointer-events: none;
+  color-scheme: light dark;
 }
 
 /* Over the page's own content */
 .ds-c-alert {
-  box-shadow: 0 var(--ds-b-size-4) var(--ds-b-size-16) #0004;
   pointer-events: auto;
+  box-shadow: 0 var(--ds-b-size-4) var(--ds-b-size-16) #0004;
 }
 
 /* What the base gives a page of ours, which the shadow root does not have */
@@ -29,10 +29,10 @@ img:not([src]) {
 }
 
 a {
-  border-radius: var(--ds-b-outline-radius-focus);
   color: var(--ds-b-color-primary);
   text-decoration-thickness: var(--ds-b-size-border-1);
   text-underline-offset: 0.25em;
+  border-radius: var(--ds-b-outline-radius-focus);
 
   &:not([href]) {
     display: none;

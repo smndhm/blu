@@ -7,80 +7,80 @@
 @layer ds.components {
   .ds-c-button {
     display: inline-block;
-    border: var(--ds-b-size-border-2) solid var(--ds-b-color-primary);
-    border-radius: var(--ds-b-size-radius);
-    background-color: var(--ds-b-color-primary);
-    color: var(--ds-b-color-text-on-primary);
-    cursor: pointer;
+    padding-block: var(--ds-b-size-4);
+    padding-inline: var(--ds-b-size-12);
     font-family: var(--ds-b-font-family);
     font-size: inherit;
     font-weight: inherit;
     line-height: inherit;
-    padding-block: var(--ds-b-size-4);
-    padding-inline: var(--ds-b-size-12);
+    color: var(--ds-b-color-text-on-primary);
     text-decoration: none;
+    cursor: pointer;
+    background-color: var(--ds-b-color-primary);
+    border: var(--ds-b-size-border-2) solid var(--ds-b-color-primary);
+    border-radius: var(--ds-b-size-radius);
 
     /* Hovered and pressed, unless disabled: darker in the light theme, lighter in the dark one */
     &:hover:not(:disabled, [aria-disabled='true']) {
-      border-color: var(--ds-b-color-primary-hover);
       background-color: var(--ds-b-color-primary-hover);
+      border-color: var(--ds-b-color-primary-hover);
     }
 
     &:active:not(:disabled, [aria-disabled='true']) {
-      border-color: var(--ds-b-color-primary-active);
       background-color: var(--ds-b-color-primary-active);
+      border-color: var(--ds-b-color-primary-active);
     }
 
     /* Disabled, by its attribute or `aria-disabled` (a link, a button that stays focusable): grey, no hover */
     &:disabled,
     &[aria-disabled='true'] {
-      border-color: var(--ds-b-color-background-disabled);
-      background-color: var(--ds-b-color-background-disabled);
       color: var(--ds-b-color-text-disabled);
       cursor: not-allowed;
+      background-color: var(--ds-b-color-background-disabled);
+      border-color: var(--ds-b-color-background-disabled);
     }
   }
 
   .ds-c-button--outline {
-    background-color: transparent;
     color: inherit;
+    background-color: transparent;
 
     &:hover:not(:disabled, [aria-disabled='true']) {
-      border-color: var(--ds-b-color-primary);
       background-color: var(--ds-b-color-background-hover);
+      border-color: var(--ds-b-color-primary);
     }
 
     &:active:not(:disabled, [aria-disabled='true']) {
-      border-color: var(--ds-b-color-primary);
       background-color: var(--ds-b-color-background-active);
+      border-color: var(--ds-b-color-primary);
     }
 
     &:disabled,
     &[aria-disabled='true'] {
-      border-color: var(--ds-b-color-text-disabled);
       background-color: transparent;
+      border-color: var(--ds-b-color-text-disabled);
     }
   }
 
   .ds-c-button--ghost {
-    border-color: transparent;
-    background-color: transparent;
     color: inherit;
+    background-color: transparent;
+    border-color: transparent;
 
     &:hover:not(:disabled, [aria-disabled='true']) {
-      border-color: transparent;
       background-color: var(--ds-b-color-background-hover);
+      border-color: transparent;
     }
 
     &:active:not(:disabled, [aria-disabled='true']) {
-      border-color: transparent;
       background-color: var(--ds-b-color-background-active);
+      border-color: transparent;
     }
 
     &:disabled,
     &[aria-disabled='true'] {
-      border-color: transparent;
       background-color: transparent;
+      border-color: transparent;
     }
   }
 
@@ -88,8 +88,8 @@
   @media (forced-colors: active) {
     .ds-c-button:disabled,
     .ds-c-button[aria-disabled='true'] {
-      border-color: GrayText;
       color: GrayText;
+      border-color: GrayText;
     }
   }
 }

@@ -7,16 +7,16 @@
   .ds-c-tag {
     display: inline-block;
     padding: 0 var(--ds-b-size-4);
-    border-radius: var(--ds-b-size-radius-small);
-    background-color: var(--ds-b-color-primary);
-    color: var(--ds-b-color-text-on-primary);
     font-size: var(--ds-b-size-12);
     font-weight: 700;
 
     /* A 16px line for its 12px text, 2px of room above and below it: 16px high, on the base 4 */
     line-height: calc(16 / 12);
+    vertical-align: middle;
+    color: var(--ds-b-color-text-on-primary);
     outline: var(--ds-b-size-border-1) solid transparent;
     outline-offset: calc(-1 * var(--ds-b-size-border-1));
-    vertical-align: middle;
+    background-color: var(--ds-b-color-primary);
+    border-radius: var(--ds-b-size-radius-small);
   }
 }

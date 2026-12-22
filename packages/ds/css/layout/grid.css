@@ -5,10 +5,10 @@
     --ds-l-grid-size-min: 18rem;
 
     display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--ds-l-grid-size-min)), 1fr));
+    gap: var(--ds-b-size-16);
     padding: 0;
     margin: 0;
-    gap: var(--ds-b-size-16);
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--ds-l-grid-size-min)), 1fr));
     list-style: none;
   }
 }

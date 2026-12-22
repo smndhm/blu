@@ -6,9 +6,9 @@
 
 @layer ds.layout {
   .ds-l-page {
-    margin-inline: auto;
     max-inline-size: 44rem;
     padding-inline: var(--ds-b-size-16);
+    margin-inline: auto;
 
     /* Printed: the sheet's whole width */
     @media print {
