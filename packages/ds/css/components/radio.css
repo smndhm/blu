@@ -10,15 +10,15 @@
 
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
     column-gap: var(--ds-b-size-8);
+    align-items: center;
   }
 
   .ds-c-radio__control {
     flex: none;
-    margin: 0;
-    block-size: var(--ds-c-radio-size-control);
     inline-size: var(--ds-c-radio-size-control);
+    block-size: var(--ds-c-radio-size-control);
+    margin: 0;
 
     &:disabled {
       cursor: not-allowed;
@@ -33,9 +33,9 @@
   /* The whole row, set in by the control and the gap: under the label */
   .ds-c-radio__description {
     flex-basis: 100%;
-    color: var(--ds-b-color-text-muted);
-    margin-block: var(--ds-b-size-4) 0;
     padding-inline-start: calc(var(--ds-c-radio-size-control) + var(--ds-b-size-8));
+    margin-block: var(--ds-b-size-4) 0;
+    color: var(--ds-b-color-text-muted);
   }
 
   @media (forced-colors: active) {

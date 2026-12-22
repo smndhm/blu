@@ -11,9 +11,9 @@
 
 /* A file over it: a solid border, not the color alone */
 :host([dragging]) {
-  border-style: solid;
-  border-color: var(--ds-b-color-primary);
   background-color: var(--ds-b-color-background-hover);
+  border-color: var(--ds-b-color-primary);
+  border-style: solid;
 }
 
 @media (forced-colors: active) {

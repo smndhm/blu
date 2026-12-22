@@ -11,9 +11,9 @@
 
     /* Set on the hero, a page or `:root`, so not declared here, as its text's */
     & :is(h1, h2, h3, h4, h5, h6) {
+      margin-block-end: var(--ds-b-size-8);
       font-size: var(--ds-c-hero-size-heading, var(--ds-b-size-display));
       line-height: 1;
-      margin-block-end: var(--ds-b-size-8);
     }
 
     & hgroup {
@@ -36,8 +36,8 @@
   .ds-c-hero--media {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
     gap: var(--ds-b-size-32);
+    align-items: center;
 
     & > :not(.ds-c-hero__media) {
       flex: 1 1 18rem;
@@ -46,7 +46,7 @@
 
   .ds-c-hero__media {
     flex: none;
-    block-size: auto;
     inline-size: 10rem;
+    block-size: auto;
   }
 }

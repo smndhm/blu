@@ -2,8 +2,8 @@
 
 @layer ds.components {
   .ds-c-links {
+    margin-block-start: var(--ds-b-size-24);
     font-size: var(--ds-b-size-20);
     font-weight: 700;
-    margin-block-start: var(--ds-b-size-24);
   }
 }

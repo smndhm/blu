@@ -7,11 +7,11 @@
 
 @layer ds.components {
   .ds-c-card {
-    border: var(--ds-b-size-border-1) solid transparent;
-    border-radius: var(--ds-b-size-radius);
-    background-color: var(--ds-b-color-background-surface);
     padding-block: var(--ds-b-size-12);
     padding-inline: var(--ds-b-size-16);
+    background-color: var(--ds-b-color-background-surface);
+    border: var(--ds-b-size-border-1) solid transparent;
+    border-radius: var(--ds-b-size-radius);
 
     & > :first-child {
       margin-block-start: 0;
@@ -24,8 +24,8 @@
 
   .ds-c-card--horizontal {
     display: flex;
-    align-items: center;
     gap: var(--ds-b-size-12);
+    align-items: center;
     text-align: start;
 
     & > img {
@@ -35,15 +35,15 @@
 
     /* Narrower than its lines when the card is, a line too long cut with an ellipsis: they keep the image's height */
     & > :not(img) {
-      line-height: 1.2;
-      margin-block: 0;
       min-inline-size: 0;
+      margin-block: 0;
+      line-height: 1.2;
     }
 
     /* Its paragraphs a little apart, such as a link over a title and its artist; the lines of each close together */
     & > :not(img) p {
-      overflow: hidden;
       margin-block: 0;
+      overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
     }

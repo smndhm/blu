@@ -3,15 +3,15 @@
 
 @layer ds.base {
   :root {
+    /* Reserve the scrollbar's room without forcing a scrollbar on short pages */
+    scrollbar-gutter: stable;
+    font-family: var(--ds-b-font-family);
+    line-height: 1.6;
+    color: var(--ds-b-color-text);
+
     /* Native checkboxes, radio buttons and progress bars in the primary color */
     accent-color: var(--ds-b-color-primary);
     background-color: var(--ds-b-color-background);
-    color: var(--ds-b-color-text);
-    font-family: var(--ds-b-font-family);
-    line-height: 1.6;
-
-    /* Reserve the scrollbar's room without forcing a scrollbar on short pages */
-    scrollbar-gutter: stable;
   }
 
   /* A cross-fade between the pages of a site */
@@ -50,29 +50,29 @@
   }
 
   h1 {
+    margin-block: 0 var(--ds-b-size-16);
     font-size: var(--ds-b-size-32);
     font-weight: 800;
-    margin-block: 0 var(--ds-b-size-16);
   }
 
   /* A size per step of the base 4, the lower levels in the text's 16px, set apart by their weight */
   h2 {
+    margin-block: var(--ds-b-size-40) var(--ds-b-size-16);
     font-size: var(--ds-b-size-24);
     font-weight: 700;
-    margin-block: var(--ds-b-size-40) var(--ds-b-size-16);
   }
 
   h3 {
+    margin-block: var(--ds-b-size-32) var(--ds-b-size-8);
     font-size: var(--ds-b-size-20);
     font-weight: 800;
-    margin-block: var(--ds-b-size-32) var(--ds-b-size-8);
   }
 
   h4,
   h5,
   h6 {
-    font-size: var(--ds-b-size-16);
     margin-block: var(--ds-b-size-24) var(--ds-b-size-8);
+    font-size: var(--ds-b-size-16);
   }
 
   h4 {
@@ -148,8 +148,8 @@
 
   a[href] {
     color: inherit;
-    text-decoration-color: var(--ds-b-color-primary);
     text-decoration-thickness: 1px;
+    text-decoration-color: var(--ds-b-color-primary);
     text-underline-offset: 0.25em;
 
     /* Hovered: the primary color and a thicker underline, not the color alone; pressed: darker still */
@@ -173,10 +173,10 @@
   /* A group of fields, such as radio buttons: without the browser's border and padding. Its legend in bold, over them,
      floated so that it sits in the flow and takes a margin, rather than on the fieldset's border */
   fieldset {
-    padding: 0;
-    border: 0;
-    margin: 0;
     min-inline-size: 0;
+    padding: 0;
+    margin: 0;
+    border: 0;
   }
 
   /* Two questions one after the other, such as a filter's: room between them */
@@ -185,11 +185,11 @@
   }
 
   legend {
-    padding: 0;
     float: inline-start;
-    font-weight: 700;
     inline-size: 100%;
+    padding: 0;
     margin-block-end: var(--ds-b-size-8);
+    font-weight: 700;
 
     & + * {
       clear: both;
@@ -199,10 +199,10 @@
   /* Folded content: its summary a pointer, its marker in the primary color. Hovered as a link: the primary color and an
      underline, not the color alone; pressed: darker still */
   summary {
-    cursor: pointer;
-    text-decoration-color: var(--ds-b-color-primary);
     text-decoration-thickness: var(--ds-b-size-border-2);
+    text-decoration-color: var(--ds-b-color-primary);
     text-underline-offset: 0.25em;
+    cursor: pointer;
 
     &::marker {
       color: var(--ds-b-color-primary);
@@ -220,9 +220,9 @@
   }
 
   :focus-visible {
-    border-radius: var(--ds-b-outline-radius-focus);
     outline: var(--ds-b-outline-focus);
     outline-offset: var(--ds-b-outline-offset-focus);
+    border-radius: var(--ds-b-outline-radius-focus);
   }
 
   img {
@@ -234,15 +234,15 @@
   }
 
   img[src$='.svg'] {
-    block-size: auto;
     inline-size: 100%;
     max-inline-size: none;
+    block-size: auto;
   }
 
   video,
   iframe {
-    block-size: auto;
     inline-size: 100%;
+    block-size: auto;
   }
 
   iframe {
@@ -251,18 +251,18 @@
 
   /* A data table: a line between rows */
   table {
-    border-collapse: collapse;
     inline-size: 100%;
     margin-block: 1em;
+    border-collapse: collapse;
   }
 
   th,
   td {
-    border-block-end: var(--ds-b-size-border-1) solid var(--ds-b-color-border);
     padding-block: var(--ds-b-size-8);
     padding-inline: 0 var(--ds-b-size-16);
-    text-align: start;
     vertical-align: top;
+    text-align: start;
+    border-block-end: var(--ds-b-size-border-1) solid var(--ds-b-color-border);
   }
 
   tbody th {
@@ -271,11 +271,11 @@
 
   /* A quote set apart: a line in the primary color, larger text */
   blockquote {
-    border-inline-start: var(--ds-b-size-border-4) solid var(--ds-b-color-primary);
-    font-size: var(--ds-b-size-20);
+    padding-inline-start: var(--ds-b-size-16);
     margin-block: var(--ds-b-size-40) 0;
     margin-inline: 0;
-    padding-inline-start: var(--ds-b-size-16);
+    font-size: var(--ds-b-size-20);
+    border-inline-start: var(--ds-b-size-border-4) solid var(--ds-b-color-primary);
   }
 
   pre,
@@ -284,16 +284,16 @@
   }
 
   pre {
-    direction: ltr;
-    hyphens: none;
-    line-height: 1.375;
     margin-block: 0.5em;
     overflow-x: auto;
-    tab-size: 2;
+    line-height: 1.375;
     text-align: start;
-    white-space: pre;
-    word-break: normal;
     word-spacing: normal;
+    hyphens: none;
+    word-break: normal;
+    tab-size: 2;
+    white-space: pre;
+    direction: ltr;
   }
 
   code {
