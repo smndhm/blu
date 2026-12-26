@@ -1,5 +1,20 @@
 # simon.duhem.fr
 
+## 2.2.7
+
+### Patch Changes
+
+- f1302c7: Updated dependency `zod-validation-error` to `5.0.1`.
+- a08c50e: Updated dependency `@playwright/test` to `1.66.0`.
+  Updated dependency `playwright` to `1.66.0`.
+- 6bf3c7a: Updated dependency `playwright` to `1.65.1`.
+  Updated dependency `@playwright/test` to `1.65.1`.
+- af948af: Updated dependency `@playwright/test` to `1.66.1`.
+  Updated dependency `playwright` to `1.66.1`.
+- bb35a9b: Updated dependency `@playwright/test` to `1.65.2`.
+  Updated dependency `playwright` to `1.65.2`.
+- f1263a1: Updated dependency `@11ty/eleventy` to `3.2.0`.
+
 ## 2.2.6
 
 ### Patch Changes
