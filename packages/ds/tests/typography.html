@@ -144,6 +144,29 @@
           </div>
         </fieldset>
       </section>
+
+      <section aria-labelledby="form">
+        <h2 id="form">A form</h2>
+        <form class="ds-l-form">
+          <div class="ds-c-field">
+            <label class="ds-c-field__label" for="form-name">Name</label>
+            <input class="ds-c-field__control" id="form-name" value="Simon" />
+          </div>
+          <fieldset class="ds-l-form__group">
+            <legend>Infos</legend>
+            <div class="ds-c-checkbox">
+              <input class="ds-c-checkbox__control" type="checkbox" id="form-date" checked />
+              <label class="ds-c-checkbox__label" for="form-date">The date</label>
+            </div>
+            <div class="ds-c-checkbox">
+              <input class="ds-c-checkbox__control" type="checkbox" id="form-steps" aria-describedby="form-steps-description" />
+              <label class="ds-c-checkbox__label" for="form-steps">The steps</label>
+              <p class="ds-c-checkbox__description" id="form-steps-description">Today's</p>
+            </div>
+          </fieldset>
+          <div><button class="ds-c-button" type="button">Save</button></div>
+        </form>
+      </section>
     </main>
     <script type="module">
       // Each level's caption, from its computed style: size, weight, margins

@@ -1,0 +1,21 @@
+/* A form's blocks one under the other, its fields, its questions and its button, room between them, as between two
+   questions; a question's fields (`__group`, on its fieldset), closer. A layout the form takes, so that a form on one
+   line, such as a search and its button, keeps its own. A button goes in a block of its own, so that it is not as wide
+   as the form */
+
+@layer ds.layout {
+  .ds-l-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--ds-b-size-24);
+
+    & > * {
+      margin-block: 0;
+    }
+  }
+
+  /* Its fields one under the other: margins rather than a gap, as its legend is in the flow, over them, with its own */
+  .ds-l-form__group > :not(legend) + * {
+    margin-block-start: var(--ds-b-size-16);
+  }
+}
