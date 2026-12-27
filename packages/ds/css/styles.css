@@ -6,6 +6,7 @@
 @import './base.css';
 @import './utilities.css';
 @import './layout/cluster.css';
+@import './layout/form.css';
 @import './layout/grid.css';
 @import './layout/page.css';
 @import './layout/stack.css';
