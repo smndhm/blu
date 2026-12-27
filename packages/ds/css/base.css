@@ -196,6 +196,19 @@
     }
   }
 
+  /* A form's blocks, its fields, questions and button, one under the other: room between them, as between two
+     questions. Its blocks only, with a margin rather than a flex column, so that a form on one line, such as a search
+     and its button, stays on one line */
+  form > :is(div, p, fieldset, details) + :is(div, p, fieldset, details, button) {
+    margin-block-start: var(--ds-b-size-24);
+  }
+
+  /* A question's fields, such as its checkboxes, or a part of a form's: one under the other, room between them, less
+     than between questions */
+  fieldset > :is(div, p, details) + :is(div, p, details) {
+    margin-block-start: var(--ds-b-size-16);
+  }
+
   /* Folded content: its summary a pointer, its marker in the primary color. Hovered as a link: the primary color and an
      underline, not the color alone; pressed: darker still */
   summary {
