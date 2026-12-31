@@ -68,6 +68,10 @@ Rien d'utile ici, juste pour le plaisir. J'ai décliné Daron Crew dans plein de
 
 ![Dix versions de « Daron Crew » : cristal, trait, Miami, Posca, néon, chocolat, ballons, vitrail, miroir et jeu vidéo des années 90.](./4.png)
 
+Tout part du même fichier SVG. Un script Python le donne à Blender, qui met les lettres en volume. La forme de départ est toujours la même : ce qui change, c'est la matière, la lumière et le décor.
+
+Ensuite, chaque style a sa technique. Pour le néon, chaque arête des lettres devient un tube lumineux. Pour les ballons, les lettres gonflent à partir de leur contour, jusqu'à se presser les unes contre les autres. Et pour le miroir, il faut surtout choisir ce qu'on met derrière la caméra, puisque c'est ce qu'il reflète.
+
 La suite est sur [le compte Instagram du Daron Crew](https://www.instagram.com/daroncrew/).
 
 ## Un article dans 24 jours de web
