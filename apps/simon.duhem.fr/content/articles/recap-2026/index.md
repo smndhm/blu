@@ -26,11 +26,11 @@ Il est disponible [sur le store Pebble](https://apps.repebble.com/world-cup-2026
 
 ### Claude Fails
 
-Avant d'en arriver là, il y a eu un premier essai. Les chiffres n'étaient pas tout à fait les bons, et la technique utilisée pour les dessiner a vite montré ses limites.
+Pour faire la montre Coupe du monde, il y a eu quelques ratés, et celui-ci en fait partie. Les chiffres n'étaient pas tout à fait les bons, et la technique utilisée pour les dessiner a vite montré ses limites.
 
 ![Trois montres Pebble affichent 18:36, 23:59 et 05:47 en gros chiffres, blancs sur la première, de quatre couleurs sur les autres.](./2.png)
 
-C'était raté, mais je trouvais le résultat intéressant. Alors je l'ai gardé, et il a son propre cadran : [Claude Fails](https://apps.repebble.com/claude-fails_6a2a58c32a809d000935dd97).
+Mais je trouvais le résultat intéressant. Alors je l'ai gardé, et il a son propre cadran : [Claude Fails](https://apps.repebble.com/claude-fails_6a2a58c32a809d000935dd97).
 
 ## Quand ouvrir les fenêtres
 
