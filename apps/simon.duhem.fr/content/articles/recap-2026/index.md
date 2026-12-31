@@ -16,7 +16,7 @@ Certains de ces projets traînaient depuis des années. Voici le récap.
 
 ## La Coupe du monde au poignet
 
-J'aimais beaucoup la police utilisée pour le 26 de la Coupe du monde. Je me suis dit que ça pouvait être sympa sur une montre, et comme j'avais déjà fait [LSLT](/articles/lslt-pebble-watchface/), je savais par où commencer.
+J'aime beaucoup le logo de la Coupe du monde, et particulièrement son 26. Je me suis dit qu'on pourrait faire une police avec ces chiffres, et la mettre sur une montre. Comme j'avais déjà fait [LSLT](/articles/lslt-pebble-watchface/), je savais par où commencer.
 
 ![Trois montres Pebble affichent 20:26 en gros chiffres arrondis qui se chevauchent : en noir et blanc, aux couleurs du Mexique et aux couleurs de la France.](./1.png)
 
