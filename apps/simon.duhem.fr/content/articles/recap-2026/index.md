@@ -60,7 +60,7 @@ J'ai aussi refait ce site. Et je voulais de la cohérence entre mes différents 
 
 Il n'est pas complet, et c'est normal : j'ajoute ce qu'il faut quand le besoin apparaît, pas avant. Et avant d'ajouter quoi que ce soit, je regarde si un élément HTML natif ne fait pas déjà le travail.
 
-Quant aux titres, ils sont en [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque). J'adore cette fonte.
+Quant aux titres, ils sont en [Bricolage Grotesque](https://ateliertriay.github.io/bricolage/). J'adore cette fonte.
 
 ## Daron Crew dans tous ses états
 
@@ -76,7 +76,7 @@ La suite est sur [le compte Instagram du Daron Crew](https://www.instagram.com/d
 
 ## Un article dans 24 jours de web
 
-C'est la deuxième année que j'y participe. Cette fois, je réponds à une question que personne ne se pose : [quand faut-il utiliser `aria-hidden="false"` ?](/articles/aria-hidden-false/)
+C'est la deuxième année que j'y participe. Cette fois, je réponds à une question que personne ne se pose : [quand faut-il utiliser `aria-hidden="false"` ?](https://www.24joursdeweb.fr/2026/aria-hidden-false-enquete)
 
 Spoiler : jamais.
 
