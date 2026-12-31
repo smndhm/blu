@@ -66,9 +66,9 @@ Quant aux titres, ils sont en [Bricolage Grotesque](https://fonts.google.com/spe
 
 Rien d'utile ici, juste pour le plaisir. J'ai décliné Daron Crew dans plein de styles : cristal, néon, Posca, vitrail, miroir, jeu vidéo des années 90, ballons...
 
-![« Daron Crew » en grandes lettres, chacune dans un style : cristal, néon, Posca, vitrail, miroir, jeu vidéo des années 90, trait, Miami et ballons roses.](./4.png)
+![Dix versions de « Daron Crew » : cristal, trait, Miami, Posca, néon, chocolat, ballons, vitrail, miroir et jeu vidéo des années 90.](./4.png)
 
-Ici, chaque lettre a le sien. La suite est sur [le compte Instagram du Daron Crew](https://www.instagram.com/daroncrew/).
+La suite est sur [le compte Instagram du Daron Crew](https://www.instagram.com/daroncrew/).
 
 ## Un article dans 24 jours de web
 
