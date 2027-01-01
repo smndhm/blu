@@ -1,5 +1,11 @@
 # @dume/webcomp-utils
 
+## 1.0.7
+
+### Patch Changes
+
+- 363851f: Updated dependency `typedoc-plugin-markdown` to `4.14.2`.
+
 ## 1.0.6
 
 ### Patch Changes
